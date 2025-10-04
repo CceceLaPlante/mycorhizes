@@ -1,0 +1,1 @@
+c'est l'appareil reproducteur des champi, autrement dit la partie qu'on voit et qu'on cueille.

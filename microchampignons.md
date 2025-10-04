@@ -1,0 +1,1 @@
+catégorie four-tout qui regroupe les champignons de **très petite taille** voir **microscopiques** 
